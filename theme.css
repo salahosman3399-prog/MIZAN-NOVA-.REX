@@ -1,0 +1,74 @@
+
+/* MIZAN NOVA - Visual Identity */
+
+:root {
+  --room-cycle: #d6aa35;
+  --room-knowledge: #36a66b;
+  --room-saved: #d94b4b;
+  --room-guide: #9a70d6;
+  --room-special: #ffffff;
+
+  --gold-glow: rgba(214, 170, 53, 0.18);
+  --green-glow: rgba(54, 166, 107, 0.18);
+  --red-glow: rgba(217, 75, 75, 0.18);
+  --purple-glow: rgba(154, 112, 214, 0.18);
+}
+
+.room-cycle {
+  --room-color: var(--room-cycle);
+  --room-glow: var(--gold-glow);
+}
+
+.room-knowledge {
+  --room-color: var(--room-knowledge);
+  --room-glow: var(--green-glow);
+}
+
+.room-saved {
+  --room-color: var(--room-saved);
+  --room-glow: var(--red-glow);
+}
+
+.room-guide {
+  --room-color: var(--room-guide);
+  --room-glow: var(--purple-glow);
+}
+
+.room-special {
+  --room-color: var(--room-special);
+  --room-glow: rgba(255, 255, 255, 0.12);
+}
+
+.room-card {
+  background: var(--surface);
+  border: 1px solid var(--room-color);
+  border-radius: 14px;
+  box-shadow: 0 0 18px var(--room-glow);
+}
+
+.room-title {
+  color: var(--room-color);
+}
+
+.room-button {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 16px;
+  color: var(--text);
+  background: var(--surface-light);
+  border: 1px solid var(--room-color);
+  border-radius: 10px;
+  transition: background 0.2s ease;
+}
+
+.room-button:active {
+  background: var(--room-glow);
+}
+
+.text-muted {
+  color: var(--text-muted);
+}
+
+.hidden {
+  display: none !important;
+}
