@@ -1,0 +1,15 @@
+
+{
+  "id": "./",
+  "name": "MIZAN NOVA - REX",
+  "short_name": "MIZAN NOVA",
+  "description": "Interactive Accounting Learning Application",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#080808",
+  "theme_color": "#080808"
+}
